@@ -4,7 +4,7 @@ Lista atualizada todo dia com vagas de tecnologia de empresas de fora que **acei
 
 As vagas vêm direto das páginas de carreira das empresas (Greenhouse, Lever, Ashby) e da Gupy, coletadas a cada hora pelo [Jobloom](https://jobs.91-90-81-119.sslip.io). Cada link abre a vaga com o botão para se candidatar na página da empresa e um diagnóstico grátis do seu currículo para ela.
 
-Atualizado em 2026-12-12 12:23 UTC · 53 vagas internacionais abertas · [RSS](https://jobs.91-90-81-119.sslip.io/feed.xml?area=internacionais)
+Atualizado em 2026-12-13 12:23 UTC · 52 vagas internacionais abertas · [RSS](https://jobs.91-90-81-119.sslip.io/feed.xml?area=internacionais)
 
 ⭐ Dê uma estrela para acompanhar.
 
@@ -64,7 +64,6 @@ Atualizado em 2026-12-12 12:23 UTC · 53 vagas internacionais abertas · [RSS](h
 | [(EG0078) Senior Adobe Launch and Web SDK Engineer - Talent Connection](https://jobs.91-90-81-119.sslip.io/vaga/eg0078-senior-adobe-launch-and-web-sdk-engineer-talent-connection-nort--Z3JlZW5ob3VzZTpub3J0YWw6NTI5NDgyMTAwNw) | Nortal | 2026-11-15 |
 | [Senior Web Software Development Engineer (SDE)](https://jobs.91-90-81-119.sslip.io/vaga/senior-web-software-development-engineer-sde-devsavant--YXNoYnk6ZGV2c2F2YW50OmRlZDE3ZDZjLWZlYjEtNDc3Zi05OTM4LWJhOWRkOWUzNmQzNQ) | Devsavant | 2026-11-13 |
 | [(1632) Staff Backend Engineer (Java and Golang)](https://jobs.91-90-81-119.sslip.io/vaga/1632-staff-backend-engineer-java-and-golang-nortal--Z3JlZW5ob3VzZTpub3J0YWw6NTI5NDk1NDAwNw) | Nortal | 2026-11-13 |
-| [Software Engineer (MAUI)](https://jobs.91-90-81-119.sslip.io/vaga/software-engineer-maui-arionkoder--Z3JlZW5ob3VzZTphcmlvbmtvZGVyOjU0ODA1MDMwMDg) | Arionkoder | 2026-11-12 |
 
 ## Remotas no Brasil por área
 
@@ -160,6 +159,7 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/mobile
 
 | Vaga | Empresa | Publicada |
 |---|---|---|
+| [[Job-33017] Principal AI Engineer](https://jobs.91-90-81-119.sslip.io/vaga/job-33017-principal-ai-engineer-ciandt--bGV2ZXI6Y2lhbmR0Ojg0ODljMzllLTUzNzItNGNhMS1iODhkLWUzYjlmMmI1ZGNmYQ) | Ciandt | 2026-12-12 |
 | [Consultor Investigação Corporativa Sênior - Foco em Dados e IA](https://jobs.91-90-81-119.sslip.io/vaga/consultor-investigacao-corporativa-senior-foco-em-dados-e-ia-protiviti--Z3VweToxMzAyNDA5MA) | Protiviti | 2026-12-11 |
 | [Analista de Sustentabilidade e Dados Sênior (ESG)](https://jobs.91-90-81-119.sslip.io/vaga/analista-de-sustentabilidade-e-dados-senior-esg-darede--Z3VweToxMzAyNDAxNg) | Darede | 2026-12-11 |
 | [Lead Machine Learning Engineer](https://jobs.91-90-81-119.sslip.io/vaga/lead-machine-learning-engineer-nubank--YXNoYnk6bnViYW5rOjFhMGQzNjc1LTU0NzktNGMyYi04NDhjLWVjODE1MjVmNjdkMQ) | Nubank | 2026-12-11 |
@@ -174,7 +174,6 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/mobile
 | [Pessoa Analista de Dados Sênior de Crédito](https://jobs.91-90-81-119.sslip.io/vaga/pessoa-analista-de-dados-senior-de-credito-caju--Z3VweToxMjk1NTU4MQ) | Caju | 2026-12-10 |
 | [Engenheiro de Dados (Databricks/Kafka)\| PL (Remote)](https://jobs.91-90-81-119.sslip.io/vaga/engenheiro-de-dados-databricks-kafka-pl-remote-air-company--Z3VweToxMzAxMjc4MQ) | Air Company | 2026-12-10 |
 | [Pessoa Engenheira de Dados](https://jobs.91-90-81-119.sslip.io/vaga/pessoa-engenheira-de-dados-bip-brasil--Z3VweToxMzAxNjk0NQ) | BIP Brasil | 2026-12-10 |
-| [Arquiteto de Dados Sênior](https://jobs.91-90-81-119.sslip.io/vaga/arquiteto-de-dados-senior-montreal-tecnologia-e-inovacao--Z3VweToxMzAxNjM0OA) | Montreal \| Tecnologia e Inovação | 2026-12-10 |
 
 Mais: https://jobs.91-90-81-119.sslip.io/vagas/dados
 
