@@ -4,7 +4,7 @@ Lista atualizada todo dia com vagas de tecnologia de empresas de fora que **acei
 
 As vagas vêm direto das páginas de carreira das empresas (Greenhouse, Lever, Ashby) e da Gupy, coletadas a cada hora pelo [Jobloom](https://jobs.91-90-81-119.sslip.io). Cada link abre a vaga com o botão para se candidatar na página da empresa e um diagnóstico grátis do seu currículo para ela.
 
-Atualizado em 2026-12-14 12:23 UTC · 50 vagas internacionais abertas · [RSS](https://jobs.91-90-81-119.sslip.io/feed.xml?area=internacionais)
+Atualizado em 2026-12-15 12:23 UTC · 48 vagas internacionais abertas · [RSS](https://jobs.91-90-81-119.sslip.io/feed.xml?area=internacionais)
 
 ⭐ Dê uma estrela para acompanhar.
 
@@ -12,16 +12,17 @@ Atualizado em 2026-12-14 12:23 UTC · 50 vagas internacionais abertas · [RSS](h
 
 | Vaga | Empresa | Publicada |
 |---|---|---|
+| [Senior Full-stack Engineer (Java/Go) - Media](https://jobs.91-90-81-119.sslip.io/vaga/senior-full-stack-engineer-java-go-media-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOjVhMTZkYjFhLWYzMDctNGMzMC05MzEyLTcyYmUxMGJjZjBjMg) | Truelogic | 2026-12-14 |
+| [Lead Engineer, Growth](https://jobs.91-90-81-119.sslip.io/vaga/lead-engineer-growth-circle--YXNoYnk6Y2lyY2xlOmM1ODEzYTQ1LWRjMWQtNDUyYy05OTYxLWEzMDNkOTAyYjY5Yw) | Circle | 2026-12-14 |
+| [Junior Back-End Engineer - Management Solutions (LATAM)](https://jobs.91-90-81-119.sslip.io/vaga/junior-back-end-engineer-management-solutions-latam-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOjA2ZDBlMzhmLWFlNDctNGU5OC1hODIxLTY5Y2Q1OTFjMjcxOQ) | Truelogic | 2026-12-14 |
 | [AI Systems Engineer (Mid-Level)](https://jobs.91-90-81-119.sslip.io/vaga/ai-systems-engineer-mid-level-devsavant--YXNoYnk6ZGV2c2F2YW50OjgxOThiZjkxLTM1Y2YtNDdlNS1hMDUwLWRlMjg3Zjg0NDA2NA) | Devsavant | 2026-12-11 |
 | [AI Agent Engineer (Mid-Level)](https://jobs.91-90-81-119.sslip.io/vaga/ai-agent-engineer-mid-level-devsavant--YXNoYnk6ZGV2c2F2YW50OjI4YzRlMDVjLTM4NmItNDhhNy04NGE4LTcwNTdiMDRhZTg5Mw) | Devsavant | 2026-12-11 |
 | [Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (LATAM)](https://jobs.91-90-81-119.sslip.io/vaga/senior-back-end-engineer-net-azure-creative-media-social-latam-truelog--YXNoYnk6dHJ1ZWxvZ2ljOjBjN2RkMjFhLTdiZTctNDJmYi04N2IwLTRkMjhlODc0MDA4Mw) | Truelogic | 2026-12-11 |
 | [Senior Site Reliability Engineer - Public Cloud](https://jobs.91-90-81-119.sslip.io/vaga/senior-site-reliability-engineer-public-cloud-canonical--Z3JlZW5ob3VzZTpjYW5vbmljYWw6ODQ3NjQzMA) | Canonical | 2026-12-11 |
 | [Senior Data Architect (Snowflake)- Market Research - LATAM](https://jobs.91-90-81-119.sslip.io/vaga/senior-data-architect-snowflake-market-research-latam-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOjc5ODNiYzBmLWJkYTMtNGE5ZS04MzkyLTRjMzg3MGI4MWVhMA) | Truelogic | 2026-12-11 |
-| [Junior Back-End Engineer - Management Solutions (LATAM)](https://jobs.91-90-81-119.sslip.io/vaga/junior-back-end-engineer-management-solutions-latam-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOjA2ZDBlMzhmLWFlNDctNGU5OC1hODIxLTY5Y2Q1OTFjMjcxOQ) | Truelogic | 2026-12-10 |
 | [(1648) Staff Cloud Network Engineer](https://jobs.91-90-81-119.sslip.io/vaga/1648-staff-cloud-network-engineer-nortal--Z3JlZW5ob3VzZTpub3J0YWw6NTMyMTkzMTAwNw) | Nortal | 2026-12-10 |
 | [Site Reliability Engineer - LatAM](https://jobs.91-90-81-119.sslip.io/vaga/site-reliability-engineer-latam-sporty-group--Z3JlZW5ob3VzZTpzcG9ydHlncm91cDo1MDc0Mjg1MTAx) | Sporty Group | 2026-12-10 |
 | [1647 - Senior WAF Engineer](https://jobs.91-90-81-119.sslip.io/vaga/1647-senior-waf-engineer-nortal--Z3JlZW5ob3VzZTpub3J0YWw6NTMyMTkyMTAwNw) | Nortal | 2026-12-09 |
-| [Quality Engineer (Automation JS/TS) - Software Industry](https://jobs.91-90-81-119.sslip.io/vaga/quality-engineer-automation-js-ts-software-industry-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOmIzZDM3NGM3LTEzZGYtNDIxMi05N2IyLTFkNjhiYTMxNzJlOQ) | Truelogic | 2026-12-09 |
 | [(EG0085) Semi- Senior Java Engineer - Talent Connection](https://jobs.91-90-81-119.sslip.io/vaga/eg0085-semi-senior-java-engineer-talent-connection-nortal--Z3JlZW5ob3VzZTpub3J0YWw6NTMxODAzNzAwNw) | Nortal | 2026-12-09 |
 | [(EG0086) Semi Senior DevOps Engineer - Talent Connection](https://jobs.91-90-81-119.sslip.io/vaga/eg0086-semi-senior-devops-engineer-talent-connection-nortal--Z3JlZW5ob3VzZTpub3J0YWw6NTMxODAzODAwNw) | Nortal | 2026-12-09 |
 | [Senior Finance Engineer](https://jobs.91-90-81-119.sslip.io/vaga/senior-finance-engineer-camunda--YXNoYnk6Y2FtdW5kYTo3ODY2NWRhMC04ZTE5LTQ1YWMtYmQyZS1hYzNmMWE5MTFjOTY) | Camunda | 2026-12-08 |
@@ -59,9 +60,6 @@ Atualizado em 2026-12-14 12:23 UTC · 50 vagas internacionais abertas · [RSS](h
 | [Senior Site Reliability Engineer](https://jobs.91-90-81-119.sslip.io/vaga/senior-site-reliability-engineer-wikimedia-foundation--Z3JlZW5ob3VzZTp3aWtpbWVkaWE6ODM5NzA1MA) | Wikimedia Foundation | 2026-11-17 |
 | [Forward Deployed Engineer](https://jobs.91-90-81-119.sslip.io/vaga/forward-deployed-engineer-camunda--YXNoYnk6Y2FtdW5kYToyMTg2NTEyYS1kMTI5LTQyNTItYmI3OS1mYmU4NDdkYzA1YWY) | Camunda | 2026-11-17 |
 | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://jobs.91-90-81-119.sslip.io/vaga/graduate-software-engineer-open-source-and-linux-canonical-ubuntu-cano--Z3JlZW5ob3VzZTpjYW5vbmljYWw6ODM3OTgyNQ) | Canonical | 2026-11-16 |
-| [Senior DevOps Engineer II - Europe, Brazil (m/w/d)](https://jobs.91-90-81-119.sslip.io/vaga/senior-devops-engineer-ii-europe-brazil-m-w-d-storyblok--Z3JlZW5ob3VzZTpzdG9yeWJsb2s6NTAzNjU2NDEwMQ) | Storyblok | 2026-11-16 |
-| [(EG0079) Senior OneTrust Platform Configuration Engineer - Talent Connection](https://jobs.91-90-81-119.sslip.io/vaga/eg0079-senior-onetrust-platform-configuration-engineer-talent-connecti--Z3JlZW5ob3VzZTpub3J0YWw6NTI5NDg3MzAwNw) | Nortal | 2026-11-15 |
-| [(EG0078) Senior Adobe Launch and Web SDK Engineer - Talent Connection](https://jobs.91-90-81-119.sslip.io/vaga/eg0078-senior-adobe-launch-and-web-sdk-engineer-talent-connection-nort--Z3JlZW5ob3VzZTpub3J0YWw6NTI5NDgyMTAwNw) | Nortal | 2026-11-15 |
 
 ## Remotas no Brasil por área
 
@@ -69,21 +67,21 @@ Atualizado em 2026-12-14 12:23 UTC · 50 vagas internacionais abertas · [RSS](h
 
 | Vaga | Empresa | Publicada |
 |---|---|---|
+| [Senior Backend Software Engineer - Data Catalog](https://jobs.91-90-81-119.sslip.io/vaga/senior-backend-software-engineer-data-catalog-jobgether--bGV2ZXI6am9iZ2V0aGVyOjFiMzRiNTU4LWNiN2ItNGUxOC1iYzJiLWJmN2IyMWFkZDg2YQ) | Jobgether | 2026-12-15 |
+| [Desenvolvedor(a) Backend Sênior (Ruby on Rails ou Go)](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-a-backend-senior-ruby-on-rails-ou-go-jobgether--bGV2ZXI6am9iZ2V0aGVyOjQyNmViODFkLTRkMjctNDU4OC1iZDFiLWYzZjg4N2Y5MzRjNA) | Jobgether | 2026-12-15 |
+| [Senior Java Engineer (AWS & Microservices)](https://jobs.91-90-81-119.sslip.io/vaga/senior-java-engineer-aws-microservices-oowlish--bGV2ZXI6b293bGlzaDplM2I3YWM0NC03NmE5LTQxY2UtOWZhYy02YWQ3ZGU0OTFjOWM) | Oowlish | 2026-12-14 |
+| [Desenvolvedor(a) Backend Sênior (Ruby on Rails ou Go) - 2 vagas](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-a-backend-senior-ruby-on-rails-ou-go-2-vagas-clicksign--Z3VweToxMzAyOTc0OA) | Clicksign | 2026-12-14 |
+| [Desenvolvedor Backend Pleno - NodeJS/Java/Python](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-backend-pleno-nodejs-java-python-deliver-it--Z3VweToxMzAyOTY1Ng) | Deliver IT | 2026-12-14 |
+| [Backend Developer](https://jobs.91-90-81-119.sslip.io/vaga/backend-developer-stefanini-latam--Z3VweToxMzAyNjY3OA) | Stefanini Latam | 2026-12-14 |
+| [Backend Developer (Java/Node.js) \| Vaga Afirmativa para Pessoas com Deficiência (PcD)](https://jobs.91-90-81-119.sslip.io/vaga/backend-developer-java-node-js-vaga-afirmativa-para-pessoas-com-defici--Z3JlZW5ob3VzZTpnZXRuZXQ6NTA0MTM1NDEwMQ) | Getnet | 2026-12-14 |
+| [Junior Back-End Engineer - Management Solutions (LATAM)](https://jobs.91-90-81-119.sslip.io/vaga/junior-back-end-engineer-management-solutions-latam-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOjA2ZDBlMzhmLWFlNDctNGU5OC1hODIxLTY5Y2Q1OTFjMjcxOQ) | Truelogic | 2026-12-14 |
 | [Ruby on Rails Developer](https://jobs.91-90-81-119.sslip.io/vaga/ruby-on-rails-developer-jobgether--bGV2ZXI6am9iZ2V0aGVyOmJmNmY5MzI5LTljOTQtNDQyNS1hYjZjLTc5MzVhODllNWZmMg) | Jobgether | 2026-12-14 |
 | [Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Brazil)](https://jobs.91-90-81-119.sslip.io/vaga/senior-back-end-engineer-net-azure-creative-media-social-brazil-truelo--YXNoYnk6dHJ1ZWxvZ2ljOmU5Mjg5MDdkLTY5YTAtNGQ3MS04NWE3LWY5MmM3YjQyMjA2Mw) | Truelogic | 2026-12-11 |
 | [Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (LATAM)](https://jobs.91-90-81-119.sslip.io/vaga/senior-back-end-engineer-net-azure-creative-media-social-latam-truelog--YXNoYnk6dHJ1ZWxvZ2ljOjBjN2RkMjFhLTdiZTctNDJmYi04N2IwLTRkMjhlODc0MDA4Mw) | Truelogic | 2026-12-11 |
 | [.NET Backend Developer Pleno - REMOTO](https://jobs.91-90-81-119.sslip.io/vaga/net-backend-developer-pleno-remoto-sejaveriter--Z3VweToxMzAyMDkwNQ) | #sejaveriter | 2026-12-11 |
 | [Senior NodeJS Backend Developer](https://jobs.91-90-81-119.sslip.io/vaga/senior-nodejs-backend-developer-jobgether--bGV2ZXI6am9iZ2V0aGVyOjRhMjg2ZmQ2LWY3MDctNDQ0NS04Mzk1LWMzOWVmZWQxZTFlYg) | Jobgether | 2026-12-11 |
 | [Junior Back-End Engineer - Management Solutions (Brazil)](https://jobs.91-90-81-119.sslip.io/vaga/junior-back-end-engineer-management-solutions-brazil-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOmI1NzYxZTdiLWEzYWItNDQ3Mi1hYTkyLWM5NmNhYmYwYzU3Yw) | Truelogic | 2026-12-10 |
-| [Junior Back-End Engineer - Management Solutions (LATAM)](https://jobs.91-90-81-119.sslip.io/vaga/junior-back-end-engineer-management-solutions-latam-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOjA2ZDBlMzhmLWFlNDctNGU5OC1hODIxLTY5Y2Q1OTFjMjcxOQ) | Truelogic | 2026-12-10 |
-| [[Job-33001] Senior NodeJS Backend Developer, Brazil](https://jobs.91-90-81-119.sslip.io/vaga/job-33001-senior-nodejs-backend-developer-brazil-ciandt--bGV2ZXI6Y2lhbmR0OmQ0OTJmOWU0LTY4YTgtNDg3My1iZTc5LWY5ZGMyMDgyZDc4OQ) | Ciandt | 2026-12-10 |
 | [Software Engineer Pleno GO](https://jobs.91-90-81-119.sslip.io/vaga/software-engineer-pleno-go-stone-linkedin--Z3JlZW5ob3VzZTpzdG9uZTo4MjIzMzg3MDAz) | Stone - Linkedin | 2026-12-10 |
-| [PHP Developer](https://jobs.91-90-81-119.sslip.io/vaga/php-developer-jobgether--bGV2ZXI6am9iZ2V0aGVyOmJiNGNmZWI5LWNlYTAtNDg0Ny05OGJkLWIxNGY5ZjQwMDAzMQ) | Jobgether | 2026-12-10 |
-| [Senior Engineer, Backend](https://jobs.91-90-81-119.sslip.io/vaga/senior-engineer-backend-launch-potato--Z3JlZW5ob3VzZTpsYXVuY2gyOjYyODYxNzUwMDQ) | Launch Potato | 2026-12-10 |
-| [Senior Backend Engineer, NodeJS](https://jobs.91-90-81-119.sslip.io/vaga/senior-backend-engineer-nodejs-jobgether--bGV2ZXI6am9iZ2V0aGVyOmVjODUyNDI5LWNhYjYtNDViMS05M2JhLTdkYjcwY2ExMTY4Nw) | Jobgether | 2026-12-10 |
-| [Senior Backend Engineer, Blipay](https://jobs.91-90-81-119.sslip.io/vaga/senior-backend-engineer-blipay-tilthq--YXNoYnk6dGlsdGhxOmExYmRkNDZjLWExMjEtNDMyNS1iZDk2LWUxZjFkZTVmODlmYg) | Tilthq | 2026-12-10 |
-| [Engenheiro(a) de IA Java/Kotlin \| Sênior (Remote)](https://jobs.91-90-81-119.sslip.io/vaga/engenheiro-a-de-ia-java-kotlin-senior-remote-air-company--Z3VweToxMzAxMzc1Ng) | Air Company | 2026-12-09 |
-| [Kotlin/Java Back-End Developer \| Senior (Remote)](https://jobs.91-90-81-119.sslip.io/vaga/kotlin-java-back-end-developer-senior-remote-air-company--Z3VweToxMzAxMzU5OQ) | Air Company | 2026-12-09 |
 
 Mais: https://jobs.91-90-81-119.sslip.io/vagas/backend
 
@@ -91,6 +89,10 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/backend
 
 | Vaga | Empresa | Publicada |
 |---|---|---|
+| [Desenvolvedor Java Angular Bilíngue Pleno](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-java-angular-bilingue-pleno-jobgether--bGV2ZXI6am9iZ2V0aGVyOmU3OWI5MTc3LTYxZDAtNGZmNC04YTU5LTAwMGMyZDdiNGI1Mg) | Jobgether | 2026-12-15 |
+| [Desenvolvedor(a) Front End Sênior](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-a-front-end-senior-jobgether--bGV2ZXI6am9iZ2V0aGVyOjQ3YWVhMmQxLTg1NzgtNGRlNS1iNzQ2LTUzZjJhNzQ5MWM4Nw) | Jobgether | 2026-12-15 |
+| [AEM Frontend Developer (cockpit)](https://jobs.91-90-81-119.sslip.io/vaga/aem-frontend-developer-cockpit-jobgether--bGV2ZXI6am9iZ2V0aGVyOjQ2NGM1ZmE1LWRkYjUtNGEzNy05YzMyLWI4YjA1M2VlMDY5ZQ) | Jobgether | 2026-12-15 |
+| [Desenvolvedor(a) Front End Sênior](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-a-front-end-senior-clicksign--Z3VweToxMzAyOTc5OA) | Clicksign | 2026-12-14 |
 | [Senior Frontend Software Engineer \| Fraud Services](https://jobs.91-90-81-119.sslip.io/vaga/senior-frontend-software-engineer-fraud-services-wellhub--Z3JlZW5ob3VzZTpneW1wYXNzOjg5MzkzMjEwMDI) | Wellhub | 2026-12-10 |
 | [Engenheiro de Software Pl. (React.js /Node.js)](https://jobs.91-90-81-119.sslip.io/vaga/engenheiro-de-software-pl-react-js-node-js-uol--Z3VweToxMjk3Njk4Ng) | UOL | 2026-12-09 |
 | [Engenheiro(a) de Software Frontend Pleno a Sênior (React) \| IT BTG Empresas](https://jobs.91-90-81-119.sslip.io/vaga/engenheiro-a-de-software-frontend-pleno-a-senior-react-it-btg-empresas--Z3JlZW5ob3VzZTpidGdwYWN0dWFsOjYyODI2MjgwMDQ) | BTG Pactual | 2026-12-09 |
@@ -99,13 +101,9 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/backend
 | [DESENVOLVEDOR III \| React e Java](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-iii-react-e-java-jobgether--bGV2ZXI6am9iZ2V0aGVyOjc4MzAxODc0LWJjMTYtNDcxMC05YmE3LTBjODkwNmYzMDcxYQ) | Jobgether | 2026-12-07 |
 | [AWS Cloud Engineer - Front End](https://jobs.91-90-81-119.sslip.io/vaga/aws-cloud-engineer-front-end-jobgether--bGV2ZXI6am9iZ2V0aGVyOmRmNDBlZDgzLTNkNDctNDE4Mi05ZDkzLWY2NzMzMDk1ODcwYg) | Jobgether | 2026-12-07 |
 | [FRONTEND TECH LEAD](https://jobs.91-90-81-119.sslip.io/vaga/frontend-tech-lead-sourcehub--Z3VweToxMjk4MDgxOA) | SourceHub | 2026-12-03 |
-| [Desenvolvedor Front-end React Native Sr](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-front-end-react-native-sr-jobgether--bGV2ZXI6am9iZ2V0aGVyOjc1ZGY0ZGZlLWNlYzEtNDg2My05ZWYzLTAxYWUwYmQ1YjA4NQ) | Jobgether | 2026-12-03 |
-| [Senior Developer Fullsctak \| Java & Angular](https://jobs.91-90-81-119.sslip.io/vaga/senior-developer-fullsctak-java-angular-jobgether--bGV2ZXI6am9iZ2V0aGVyOjIxOWY5NDIzLWEwYzgtNGQ5MC1iNDVkLWYzMWQ4MTZiMGNhYw) | Jobgether | 2026-12-03 |
 | [Desenvolvedor Frontend React Native Sênior - Personal](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-frontend-react-native-senior-personal-venha-ser-sanguela--Z3VweToxMjk1OTk4Mw) | VENHA SER #SANGUELARANJA 🧡🚀 | 2026-11-30 |
 | [Senior Software Engineer - Frontend - Developer Platform](https://jobs.91-90-81-119.sslip.io/vaga/senior-software-engineer-frontend-developer-platform-payward--YXNoYnk6cGF5d2FyZDo0ZTUwZDBmMy1mNzEyLTQ2OWEtOGYyYy02ZmExZmVkZDBjY2I) | Payward | 2026-11-27 |
 | [[Job-32610] Senior Developer (Python/React/AI), Brazil](https://jobs.91-90-81-119.sslip.io/vaga/job-32610-senior-developer-python-react-ai-brazil-ciandt--bGV2ZXI6Y2lhbmR0OjRmYjc5ZGUyLTI2OGQtNDgwNy05ZDI1LTQyMzY5MmNhOTZiMA) | Ciandt | 2026-11-26 |
-| [Senior Laravel Developer + React - Latin America, Remote](https://jobs.91-90-81-119.sslip.io/vaga/senior-laravel-developer-react-latin-america-remote-bluelightconsultin--bGV2ZXI6Ymx1ZWxpZ2h0Y29uc3VsdGluZzo3OWE4ZmE5Mi02YTUwLTQwN2UtOWFlMy1lMWVmOTAzOWFmYTA) | Bluelightconsulting | 2026-11-19 |
-| [Senior Laravel Developer + React - Remote, Latin America](https://jobs.91-90-81-119.sslip.io/vaga/senior-laravel-developer-react-remote-latin-america-bluelightconsultin--bGV2ZXI6Ymx1ZWxpZ2h0Y29uc3VsdGluZzozZWE5ZjQyYy0wMzk1LTRmYzgtOWM3OS0wYmNhNGZhYzE5OWE) | Bluelightconsulting | 2026-11-19 |
 
 Mais: https://jobs.91-90-81-119.sslip.io/vagas/frontend
 
@@ -113,21 +111,21 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/frontend
 
 | Vaga | Empresa | Publicada |
 |---|---|---|
+| [Senior Full-stack Engineer (Java/Go) - Media (Brazil)](https://jobs.91-90-81-119.sslip.io/vaga/senior-full-stack-engineer-java-go-media-brazil-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOmVlMWU5NDllLTg4ZDMtNDQ4MC05NzZjLWQ5ZWJiMTRmZjYzYQ) | Truelogic | 2026-12-14 |
+| [Senior Full-stack Engineer (Java/Go) - Media](https://jobs.91-90-81-119.sslip.io/vaga/senior-full-stack-engineer-java-go-media-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOjVhMTZkYjFhLWYzMDctNGMzMC05MzEyLTcyYmUxMGJjZjBjMg) | Truelogic | 2026-12-14 |
+| [Desenvolvedor(a) Fullstack Sênior \| MiniApps](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-a-fullstack-senior-miniapps-phizchat--Z3VweToxMjk3NjY1Ng) | PhizChat | 2026-12-14 |
+| [Desenvolvedor Full Stack Java/React](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-full-stack-java-react-venha-ser-sanguelaranja--Z3VweToxMzAzMDkyNQ) | VENHA SER #SANGUELARANJA 🧡🚀 | 2026-12-14 |
+| [Senior Full Stack Developer](https://jobs.91-90-81-119.sslip.io/vaga/senior-full-stack-developer-conetic-group--YXNoYnk6Y29uZXRpYy1ncm91cDpiYzlmMTlmYi1mNmYyLTQ2NzAtOThlNS0zODRmMjQ5MGI5OTc) | Conetic Group | 2026-12-14 |
+| [AI-Native Full-Stack Developer](https://jobs.91-90-81-119.sslip.io/vaga/ai-native-full-stack-developer-jobgether--bGV2ZXI6am9iZ2V0aGVyOjYxZmJhMzg0LTRkNzctNDNmMS05MDhiLWVhYmFjMTc0M2MyYg) | Jobgether | 2026-12-14 |
+| [Senior Full-Stack Engineer](https://jobs.91-90-81-119.sslip.io/vaga/senior-full-stack-engineer-jobgether--bGV2ZXI6am9iZ2V0aGVyOmEyNTJhNjliLTdjNzItNDhmOC05NGFhLTM5OTMzMDQ4ZGQ4Yg) | Jobgether | 2026-12-14 |
+| [SR Developer Fullstack .net + angular](https://jobs.91-90-81-119.sslip.io/vaga/sr-developer-fullstack-net-angular-jobgether--bGV2ZXI6am9iZ2V0aGVyOmNjZTU2OWQ4LTAyODUtNDhjZi1hNGRkLWM3NDcyOWRkZjljMw) | Jobgether | 2026-12-14 |
+| [Desenvolvedor full stack pleno](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-full-stack-pleno-jobgether--bGV2ZXI6am9iZ2V0aGVyOmQ3NTFiMzFhLWIyZTUtNGY1MS05ZjJlLWZhY2E1YTA1ZTI3Mg) | Jobgether | 2026-12-14 |
 | [Senior AI Engineer – Full Stack](https://jobs.91-90-81-119.sslip.io/vaga/senior-ai-engineer-full-stack-jobgether--bGV2ZXI6am9iZ2V0aGVyOmVmYWUzOWU1LTQxZjctNGNkNC1hZjZhLTNhM2ZjNDNhZDhlYQ) | Jobgether | 2026-12-14 |
 | [Desenvolvedor (a) Full Stack - Sênior I](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-a-full-stack-senior-i-jobgether--bGV2ZXI6am9iZ2V0aGVyOjg4NDdkY2FjLTNjZjYtNGU0YS05Zjk3LWUwZmJiZGI4N2ZiNw) | Jobgether | 2026-12-14 |
 | [Desenvolvedor Full Stack (Pleno/Acima)](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-full-stack-pleno-acima-jobgether--bGV2ZXI6am9iZ2V0aGVyOjJiNDZlOWU5LThhMTItNDAzYS1hZjBlLTExZTM3MTFiNmU2OA) | Jobgether | 2026-12-14 |
 | [Java Full-Stack Engineer (Applied AI/ML)](https://jobs.91-90-81-119.sslip.io/vaga/java-full-stack-engineer-applied-ai-ml-jobgether--bGV2ZXI6am9iZ2V0aGVyOjYwMjZjMmIyLWU0OTQtNGZmMi04OTEwLTA2M2Q4NDNjMTcyNg) | Jobgether | 2026-12-14 |
 | [Analista desenvolvedor Java Full Stack](https://jobs.91-90-81-119.sslip.io/vaga/analista-desenvolvedor-java-full-stack-venha-ser-sanguelaranja--Z3VweToxMzAyMTY5Mg) | VENHA SER #SANGUELARANJA 🧡🚀 | 2026-12-13 |
 | [Full Stack Engineer](https://jobs.91-90-81-119.sslip.io/vaga/full-stack-engineer-pronto--Z3JlZW5ob3VzZTpwcm9udG86ODk4MjI2ODAwMg) | Pronto | 2026-12-11 |
-| [C# Full-Stack Developer \| Senior (Remote)](https://jobs.91-90-81-119.sslip.io/vaga/c-full-stack-developer-senior-remote-air-company--Z3VweToxMzAyNDU1OA) | Air Company | 2026-12-11 |
-| [22793-Desenvolvedor Java - Full Stack](https://jobs.91-90-81-119.sslip.io/vaga/22793-desenvolvedor-java-full-stack-hitss-brasil--Z3VweToxMjk0ODI0NQ) | Hitss Brasil | 2026-12-11 |
-| [Java Full-Stack Engineer (Applied AI/ML)](https://jobs.91-90-81-119.sslip.io/vaga/java-full-stack-engineer-applied-ai-ml-latamcent--YXNoYnk6bGF0YW1jZW50OjIyMWVkN2ViLTdlZDMtNDRiMC05N2VkLWNkOGRkM2YxZmJmYw) | Latamcent | 2026-12-11 |
-| [Desenvolvedor(a) Fullstack Pleno](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-a-fullstack-pleno-youse-seguros--Z3VweToxMzAyMTQwMg) | Youse Seguros | 2026-12-11 |
-| [Full-Stack PHP e Vue.js Sênior (Produtos Financeiros) \| Híbrido- BH](https://jobs.91-90-81-119.sslip.io/vaga/full-stack-php-e-vue-js-senior-produtos-financeiros-hibrido-bh-novas-o--Z3VweToxMjk3NzE4NA) | Novas oportunidades na Onfly! | 2026-12-11 |
-| [Senior Full-Stack Engineer](https://jobs.91-90-81-119.sslip.io/vaga/senior-full-stack-engineer-solvd--YXNoYnk6c29sdmQ6NDIwNWQ2MGQtZjhhYS00MTdjLWE2NjctMjAwNWQ5MDI4NTEy) | Solvd | 2026-12-11 |
-| [Desenvolvedor fullstack sr - java/react](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-fullstack-sr-java-react-jobgether--bGV2ZXI6am9iZ2V0aGVyOjhiZDEzZDkzLTY1NjctNDk4Yi1hMDVkLTIxYTE1NjFmNmQyNA) | Jobgether | 2026-12-11 |
-| [FullStack Developer](https://jobs.91-90-81-119.sslip.io/vaga/fullstack-developer-stefanini-latam--Z3VweToxMzAwMDU1NQ) | Stefanini Latam | 2026-12-10 |
-| [DESENVOLVEDOR FULLSTACK SR - JAVA/REACT](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-fullstack-sr-java-react-stefanini-group--Z3VweToxMzAxMDY1Mg) | Stefanini Group | 2026-12-10 |
 
 Mais: https://jobs.91-90-81-119.sslip.io/vagas/fullstack
 
@@ -135,6 +133,7 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/fullstack
 
 | Vaga | Empresa | Publicada |
 |---|---|---|
+| [Desenvolvedor(a) de Software Sênior \| Mobile (React Native)](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-a-de-software-senior-mobile-react-native-grupo-panvel--Z3VweToxMzAyNjQ1MQ) | Grupo Panvel | 2026-12-14 |
 | [Senior Android Developer (AI Driven)](https://jobs.91-90-81-119.sslip.io/vaga/senior-android-developer-ai-driven-jobgether--bGV2ZXI6am9iZ2V0aGVyOjE2YmM5ZGJmLTc4MzgtNDdkNC04YTE1LTQ3YmMzYjEwZGFkZg) | Jobgether | 2026-12-11 |
 | [Engenheiro de Software Pl. (Android)](https://jobs.91-90-81-119.sslip.io/vaga/engenheiro-de-software-pl-android-jobgether--bGV2ZXI6am9iZ2V0aGVyOmNjYjU4NWM5LTAwYzMtNDkyNC04YTYxLTVmMjRjZGZmNjA1Zg) | Jobgether | 2026-12-11 |
 | [Engenheiro de Software Pl. (Android)](https://jobs.91-90-81-119.sslip.io/vaga/engenheiro-de-software-pl-android-pagbank--Z3VweToxMjkwNDQyNQ) | PagBank | 2026-12-10 |
@@ -147,7 +146,6 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/fullstack
 | [Software Engineer Mobile (Android)](https://jobs.91-90-81-119.sslip.io/vaga/software-engineer-mobile-android-jobgether--bGV2ZXI6am9iZ2V0aGVyOjRiNTI0ZWE1LWY0ZDItNDM1NC1iZWVkLWNkYTVkZWJmNzczMQ) | Jobgether | 2026-12-04 |
 | [Software Engineer iOS](https://jobs.91-90-81-119.sslip.io/vaga/software-engineer-ios-jobgether--bGV2ZXI6am9iZ2V0aGVyOmY5MjQxOTZhLThlNWUtNGQ5My04ZTc2LTU5ODAzYjJlMDllOA) | Jobgether | 2026-12-04 |
 | [Engenheiro de Software Sr. (Android)](https://jobs.91-90-81-119.sslip.io/vaga/engenheiro-de-software-sr-android-pagbank--Z3VweToxMjg0NDU5Mw) | PagBank | 2026-12-03 |
-| [Desenvolvedor Front-end React Native Sr](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-front-end-react-native-sr-jobgether--bGV2ZXI6am9iZ2V0aGVyOjc1ZGY0ZGZlLWNlYzEtNDg2My05ZWYzLTAxYWUwYmQ1YjA4NQ) | Jobgether | 2026-12-03 |
 | [Senior Software Engineer - React Native - Consumer](https://jobs.91-90-81-119.sslip.io/vaga/senior-software-engineer-react-native-consumer-kraken-com--YXNoYnk6a3Jha2VuLmNvbTpmYjMxMzlmMi05YjEzLTQwMTUtODkxYy0zN2NhNzEzYzc1MGY) | Kraken Com | 2026-12-02 |
 | [Software Engineer Mobile (Android)](https://jobs.91-90-81-119.sslip.io/vaga/software-engineer-mobile-android-softdesign--Z3VweToxMjk2Njc2OQ) | SoftDesign | 2026-12-01 |
 
@@ -157,6 +155,12 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/mobile
 
 | Vaga | Empresa | Publicada |
 |---|---|---|
+| [Data Engineer, Client Pipelines and Onboarding](https://jobs.91-90-81-119.sslip.io/vaga/data-engineer-client-pipelines-and-onboarding-jobgether--bGV2ZXI6am9iZ2V0aGVyOjgzYWIyYjNmLTFkZWItNDkwNy05MGFjLTFiYWNhZDNjY2ZjMQ) | Jobgether | 2026-12-15 |
+| [Machine Learning Engineer](https://jobs.91-90-81-119.sslip.io/vaga/machine-learning-engineer-jobgether--bGV2ZXI6am9iZ2V0aGVyOjI3YjVhMDIxLTEzYmYtNDUxOS1iMDRiLTNjMzgyMWIwYTE3NQ) | Jobgether | 2026-12-15 |
+| [[Job-32915] Mid Level Data Engineer, Brazil](https://jobs.91-90-81-119.sslip.io/vaga/job-32915-mid-level-data-engineer-brazil-ciandt--bGV2ZXI6Y2lhbmR0OjRjNThkMWIyLTA2ZTktNGFkYi04ODI2LWMyYzAxNjg5MjVkMw) | Ciandt | 2026-12-14 |
+| [Engenheiro(a) de Confiabilidade de Dados (DBRE III)](https://jobs.91-90-81-119.sslip.io/vaga/engenheiro-a-de-confiabilidade-de-dados-dbre-iii-carreiras-softexpert--Z3VweToxMzAzMDM5Mw) | Carreiras SoftExpert | 2026-12-14 |
+| [Cientista de Dados Senior \| Hibrido- BH](https://jobs.91-90-81-119.sslip.io/vaga/cientista-de-dados-senior-hibrido-bh-novas-oportunidades-na-onfly--Z3VweToxMzAxNDc2Mg) | Novas oportunidades na Onfly! | 2026-12-14 |
+| [BI Operations Engineer](https://jobs.91-90-81-119.sslip.io/vaga/bi-operations-engineer-jobgether--bGV2ZXI6am9iZ2V0aGVyOjc0MjZmNTA0LWZhMjctNDVmOS04Y2NlLWMzNGYwYzFkNWY0MA) | Jobgether | 2026-12-14 |
 | [Senior AI Engineer – Full Stack](https://jobs.91-90-81-119.sslip.io/vaga/senior-ai-engineer-full-stack-jobgether--bGV2ZXI6am9iZ2V0aGVyOmVmYWUzOWU1LTQxZjctNGNkNC1hZjZhLTNhM2ZjNDNhZDhlYQ) | Jobgether | 2026-12-14 |
 | [Lead Analytics Engineer, Data Governance & Platform](https://jobs.91-90-81-119.sslip.io/vaga/lead-analytics-engineer-data-governance-platform-jobgether--bGV2ZXI6am9iZ2V0aGVyOjkxMjc4N2ZhLWI5MzEtNDRlMy1iNzI1LTZiOGRlZGUwNjUwOQ) | Jobgether | 2026-12-14 |
 | [Analytics Engineering Manager, Data Platform & Governance](https://jobs.91-90-81-119.sslip.io/vaga/analytics-engineering-manager-data-platform-governance-jobgether--bGV2ZXI6am9iZ2V0aGVyOjM4MGI0YTE2LTNjZmItNDk1Mi04NjQzLThjODNjODYwZTA2MQ) | Jobgether | 2026-12-14 |
@@ -166,12 +170,6 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/mobile
 | [Analista de Sustentabilidade e Dados Sênior (ESG)](https://jobs.91-90-81-119.sslip.io/vaga/analista-de-sustentabilidade-e-dados-senior-esg-darede--Z3VweToxMzAyNDAxNg) | Darede | 2026-12-11 |
 | [Lead Machine Learning Engineer](https://jobs.91-90-81-119.sslip.io/vaga/lead-machine-learning-engineer-nubank--YXNoYnk6bnViYW5rOjFhMGQzNjc1LTU0NzktNGMyYi04NDhjLWVjODE1MjVmNjdkMQ) | Nubank | 2026-12-11 |
 | [Java Full-Stack Engineer (Applied AI/ML)](https://jobs.91-90-81-119.sslip.io/vaga/java-full-stack-engineer-applied-ai-ml-latamcent--YXNoYnk6bGF0YW1jZW50OjIyMWVkN2ViLTdlZDMtNDRiMC05N2VkLWNkOGRkM2YxZmJmYw) | Latamcent | 2026-12-11 |
-| [Senior Data Architect (Snowflake)- Market Research - LATAM](https://jobs.91-90-81-119.sslip.io/vaga/senior-data-architect-snowflake-market-research-latam-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOjc5ODNiYzBmLWJkYTMtNGE5ZS04MzkyLTRjMzg3MGI4MWVhMA) | Truelogic | 2026-12-11 |
-| [Desenvolvedor dados bi e transformação digital sr](https://jobs.91-90-81-119.sslip.io/vaga/desenvolvedor-dados-bi-e-transformacao-digital-sr-jobgether--bGV2ZXI6am9iZ2V0aGVyOmQ4NzQzMzIwLTFmYWYtNDZkMC1hZjIxLTYzN2EzZThmMDYwYQ) | Jobgether | 2026-12-11 |
-| [Tech Lead de Dados & IA](https://jobs.91-90-81-119.sslip.io/vaga/tech-lead-de-dados-ia-jobgether--bGV2ZXI6am9iZ2V0aGVyOjkzYTE5NGFlLTQzNWYtNGU0MS1iOTRiLTkyNTVjOTI3MTJlOQ) | Jobgether | 2026-12-11 |
-| [Engenheiro de Dados \| Cresol CSC (Presencial)](https://jobs.91-90-81-119.sslip.io/vaga/engenheiro-de-dados-cresol-csc-presencial-cresol-oficial--Z3VweToxMzAxNzAyNg) | Cresol Oficial | 2026-12-10 |
-| [[Job 33025] [SR. AI Engineer] Foco em Criação e Orquestração de Agentes (Agentic SDLC)](https://jobs.91-90-81-119.sslip.io/vaga/job-33025-sr-ai-engineer-foco-em-criacao-e-orquestracao-de-agentes-age--bGV2ZXI6Y2lhbmR0OjYyMzljYTU5LWRmYWQtNDQyYy04NjE5LWQ4NzlmNTcwOWJlYg) | Ciandt | 2026-12-10 |
-| [[Job 33028] [MID AI Engineer] Foco em Criação e Orquestração de Agentes (Agentic SDLC)](https://jobs.91-90-81-119.sslip.io/vaga/job-33028-mid-ai-engineer-foco-em-criacao-e-orquestracao-de-agentes-ag--bGV2ZXI6Y2lhbmR0OmNiOGRkM2MyLWJhODgtNDNhMy04MzYwLWZiNDY2YTBkMWI4Mw) | Ciandt | 2026-12-10 |
 
 Mais: https://jobs.91-90-81-119.sslip.io/vagas/dados
 
@@ -179,6 +177,11 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/dados
 
 | Vaga | Empresa | Publicada |
 |---|---|---|
+| [Senior Platform Engineer, Lead](https://jobs.91-90-81-119.sslip.io/vaga/senior-platform-engineer-lead-jobgether--bGV2ZXI6am9iZ2V0aGVyOjVjYjZmZjg2LTlkYzEtNDkzOS1hMjczLTM1YmVjZjJlMjNmNw) | Jobgether | 2026-12-15 |
+| [Senior DevOps Engineer](https://jobs.91-90-81-119.sslip.io/vaga/senior-devops-engineer-jobgether--bGV2ZXI6am9iZ2V0aGVyOjU4MTNkYzdkLTFiYmEtNGExMC05ZjkwLThiMjBiMjJmNDQzMg) | Jobgether | 2026-12-15 |
+| [Azure Cloud Engineer](https://jobs.91-90-81-119.sslip.io/vaga/azure-cloud-engineer-oowlish--bGV2ZXI6b293bGlzaDplMjg4ODYxYi00NzEzLTQ0MjAtYTQyOS03NGUzNTU2NzdkYTA) | Oowlish | 2026-12-15 |
+| [Senior Site Reliability Engineer - Public Cloud](https://jobs.91-90-81-119.sslip.io/vaga/senior-site-reliability-engineer-public-cloud-jobgether--bGV2ZXI6am9iZ2V0aGVyOmExYmU3NTQzLTZjNjAtNGIzMy1iYmJkLTQzMTcxMjAwOTZlNw) | Jobgether | 2026-12-14 |
+| [Senior Cloud Infrastructure Engineer](https://jobs.91-90-81-119.sslip.io/vaga/senior-cloud-infrastructure-engineer-jobgether--bGV2ZXI6am9iZ2V0aGVyOjFmZTMxMjRkLTczOWQtNDM0Yy1iYTJlLTYxYWRjMjIyZDZkOA) | Jobgether | 2026-12-14 |
 | [Cloud Ops Engineer](https://jobs.91-90-81-119.sslip.io/vaga/cloud-ops-engineer-jobgether--bGV2ZXI6am9iZ2V0aGVyOmVkMWY0ZjNhLWJjMDYtNDFmOS04OWM5LTI1MTJkMDBjYjRkZg) | Jobgether | 2026-12-14 |
 | [Arquiteto de Soluções AWS/Azure DevOps - COM INGLÊS \| REMOTO](https://jobs.91-90-81-119.sslip.io/vaga/arquiteto-de-solucoes-aws-azure-devops-com-ingles-remoto-capco--Z3JlZW5ob3VzZTpjYXBjbzo4NDc2MzYz) | Capco | 2026-12-11 |
 | [Senior Site Reliability Engineer - Public Cloud](https://jobs.91-90-81-119.sslip.io/vaga/senior-site-reliability-engineer-public-cloud-canonical--Z3JlZW5ob3VzZTpjYW5vbmljYWw6ODQ3NjQzMA) | Canonical | 2026-12-11 |
@@ -189,11 +192,6 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/dados
 | [Lead Security Cloud Engineer](https://jobs.91-90-81-119.sslip.io/vaga/lead-security-cloud-engineer-jobgether--bGV2ZXI6am9iZ2V0aGVyOmE0Mjk1N2E2LTJiMmYtNGQ2NC1hOWQ1LTc1YmEzZmFkNjVhNA) | Jobgether | 2026-12-11 |
 | [(1648) Staff Cloud Network Engineer](https://jobs.91-90-81-119.sslip.io/vaga/1648-staff-cloud-network-engineer-nortal--Z3JlZW5ob3VzZTpub3J0YWw6NTMyMTkzMTAwNw) | Nortal | 2026-12-10 |
 | [Site Reliability Engineer - LatAM](https://jobs.91-90-81-119.sslip.io/vaga/site-reliability-engineer-latam-sporty-group--Z3JlZW5ob3VzZTpzcG9ydHlncm91cDo1MDc0Mjg1MTAx) | Sporty Group | 2026-12-10 |
-| [Platform Engineer Sr](https://jobs.91-90-81-119.sslip.io/vaga/platform-engineer-sr-jobgether--bGV2ZXI6am9iZ2V0aGVyOjkwZmZmNzQwLTRhM2QtNDgyMS1hNDBkLWU5NGU3MGZmMGZiNw) | Jobgether | 2026-12-10 |
-| [(EG0086) Semi Senior DevOps Engineer - Talent Connection](https://jobs.91-90-81-119.sslip.io/vaga/eg0086-semi-senior-devops-engineer-talent-connection-nortal--Z3JlZW5ob3VzZTpub3J0YWw6NTMxODAzODAwNw) | Nortal | 2026-12-09 |
-| [Senior Site Reliability Engineer (AI)](https://jobs.91-90-81-119.sslip.io/vaga/senior-site-reliability-engineer-ai-jobgether--bGV2ZXI6am9iZ2V0aGVyOjg3MWZhMDkwLTg4YTAtNDc4Zi1iMzZhLWI5Zjk0YzM5NDRkMw) | Jobgether | 2026-12-09 |
-| [Arquiteto de Infraestrutura - Cloud e Plataformas](https://jobs.91-90-81-119.sslip.io/vaga/arquiteto-de-infraestrutura-cloud-e-plataformas-jobgether--bGV2ZXI6am9iZ2V0aGVyOjgwNTEwMzU0LWRjMjctNDRjMy04NGY5LWQxZWQyODMwNjAyZg) | Jobgether | 2026-12-09 |
-| [Engenheiro Orçamentista Pleno \| Infraestrutura e Energia \| São Paulo/SP](https://jobs.91-90-81-119.sslip.io/vaga/engenheiro-orcamentista-pleno-infraestrutura-e-energia-sao-paulo-sp-an--Z3VweToxMzAwNzA0Mg) | Andrade Gutierrez | 2026-12-08 |
 
 Mais: https://jobs.91-90-81-119.sslip.io/vagas/devops
 
