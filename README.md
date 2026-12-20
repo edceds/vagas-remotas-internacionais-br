@@ -4,7 +4,7 @@ Lista atualizada todo dia com vagas de tecnologia de empresas de fora que **acei
 
 As vagas vêm direto das páginas de carreira das empresas (Greenhouse, Lever, Ashby) e da Gupy, coletadas a cada hora pelo [Jobloom](https://jobs.91-90-81-119.sslip.io). Cada link abre a vaga com o botão para se candidatar na página da empresa e um diagnóstico grátis do seu currículo para ela.
 
-Atualizado em 2026-12-19 12:23 UTC · 46 vagas internacionais abertas · [RSS](https://jobs.91-90-81-119.sslip.io/feed.xml?area=internacionais)
+Atualizado em 2026-12-20 12:23 UTC · 41 vagas internacionais abertas · [RSS](https://jobs.91-90-81-119.sslip.io/feed.xml?area=internacionais)
 
 ⭐ Dê uma estrela para acompanhar.
 
@@ -19,7 +19,6 @@ Atualizado em 2026-12-19 12:23 UTC · 46 vagas internacionais abertas · [RSS](h
 | [(1649) Senior Backend Developer (Java/Spring)](https://jobs.91-90-81-119.sslip.io/vaga/1649-senior-backend-developer-java-spring-nortal--Z3JlZW5ob3VzZTpub3J0YWw6NTMyODcxMjAwNw) | Nortal | 2026-12-16 |
 | [Senior Forward Deployed Engineer](https://jobs.91-90-81-119.sslip.io/vaga/senior-forward-deployed-engineer-devsavant--YXNoYnk6ZGV2c2F2YW50OmEyNDc1N2I1LTM4YjYtNDFjYi1iZDAwLWEwYTUwYjI4N2Q0NQ) | Devsavant | 2026-12-15 |
 | [Senior Full-Stack Engineer (TypeScript/AI Automation) - Real Estate - LATAM](https://jobs.91-90-81-119.sslip.io/vaga/senior-full-stack-engineer-typescript-ai-automation-real-estate-latam---YXNoYnk6dHJ1ZWxvZ2ljOjUzYzI3MzFmLThiYjktNDdhYi04YTkzLTY4NDlmZjQzNWFlNw) | Truelogic | 2026-12-15 |
-| [Senior Full-stack Engineer (Java/Go) - Media](https://jobs.91-90-81-119.sslip.io/vaga/senior-full-stack-engineer-java-go-media-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOjVhMTZkYjFhLWYzMDctNGMzMC05MzEyLTcyYmUxMGJjZjBjMg) | Truelogic | 2026-12-14 |
 | [Lead Engineer, Growth](https://jobs.91-90-81-119.sslip.io/vaga/lead-engineer-growth-circle--YXNoYnk6Y2lyY2xlOmM1ODEzYTQ1LWRjMWQtNDUyYy05OTYxLWEzMDNkOTAyYjY5Yw) | Circle | 2026-12-14 |
 | [Junior Back-End Engineer - Management Solutions (LATAM)](https://jobs.91-90-81-119.sslip.io/vaga/junior-back-end-engineer-management-solutions-latam-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOjA2ZDBlMzhmLWFlNDctNGU5OC1hODIxLTY5Y2Q1OTFjMjcxOQ) | Truelogic | 2026-12-14 |
 | [AI Systems Engineer (Mid-Level)](https://jobs.91-90-81-119.sslip.io/vaga/ai-systems-engineer-mid-level-devsavant--YXNoYnk6ZGV2c2F2YW50OjgxOThiZjkxLTM1Y2YtNDdlNS1hMDUwLWRlMjg3Zjg0NDA2NA) | Devsavant | 2026-12-11 |
@@ -54,10 +53,6 @@ Atualizado em 2026-12-19 12:23 UTC · 46 vagas internacionais abertas · [RSS](h
 | [Staff Data Scientist (Tech lead)](https://jobs.91-90-81-119.sslip.io/vaga/staff-data-scientist-tech-lead-devsavant--YXNoYnk6ZGV2c2F2YW50Ojc5ZmUwNTM1LTgzMTItNDhmMC1hZmRkLTU3NGFhOGRjNDI4OQ) | Devsavant | 2026-11-20 |
 | [Junior/Semi-Senior Back-End Engineer (.NET) - IT Solutions](https://jobs.91-90-81-119.sslip.io/vaga/junior-semi-senior-back-end-engineer-net-it-solutions-truelogic--YXNoYnk6dHJ1ZWxvZ2ljOjU0Y2EyYzg4LTJlNjMtNDZjNS1iYjJjLTQ1ZWUzN2I4MTdiMA) | Truelogic | 2026-11-20 |
 | [Senior Staff Site Reliability Engineer](https://jobs.91-90-81-119.sslip.io/vaga/senior-staff-site-reliability-engineer-securityscorecard--Z3JlZW5ob3VzZTpzZWN1cml0eXNjb3JlY2FyZDo4MzUwMjg1) | SecurityScorecard | 2026-11-20 |
-| [Multigres Deployment Engineer](https://jobs.91-90-81-119.sslip.io/vaga/multigres-deployment-engineer-supabase--YXNoYnk6c3VwYWJhc2U6ZjAzNWJkYTEtYjVkMy00YzViLTg3MzYtYjljMzM1ZmUxYzNi) | Supabase | 2026-11-19 |
-| [Senior Tableau Developer / BI Analyst](https://jobs.91-90-81-119.sslip.io/vaga/senior-tableau-developer-bi-analyst-coderoad--Z3JlZW5ob3VzZTpjb2Rlcm9hZDo0NTE1MjUyMDA5) | CodeRoad | 2026-11-19 |
-| [Mid-Level Blazor / .NET Developer](https://jobs.91-90-81-119.sslip.io/vaga/mid-level-blazor-net-developer-coderoad--Z3JlZW5ob3VzZTpjb2Rlcm9hZDo0NTE1MDE0MDA5) | CodeRoad | 2026-11-19 |
-| [Storage Platform Engineer](https://jobs.91-90-81-119.sslip.io/vaga/storage-platform-engineer-supabase--YXNoYnk6c3VwYWJhc2U6NDYzZDhjZDctMzA5Mi00NGViLWI4MGUtOGQyMTAwOGU1Njll) | Supabase | 2026-11-19 |
 
 ## Remotas no Brasil por área
 
@@ -98,9 +93,6 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/backend
 | [Lead Front-end Engineer (Javascript - Creative) - (HYBRID) - Digital Agency - Bogota, Colombia](https://jobs.91-90-81-119.sslip.io/vaga/lead-front-end-engineer-javascript-creative-hybrid-digital-agency-bogo--YXNoYnk6dHJ1ZWxvZ2ljOmM5NDYwNzMzLTdlMGQtNDQ0Mi1hZmQxLTczZTlkZmJjNmI1Mg) | Truelogic | 2026-12-07 |
 | [FRONTEND TECH LEAD](https://jobs.91-90-81-119.sslip.io/vaga/frontend-tech-lead-sourcehub--Z3VweToxMjk4MDgxOA) | SourceHub | 2026-12-03 |
 | [Senior Software Engineer - Frontend - Developer Platform](https://jobs.91-90-81-119.sslip.io/vaga/senior-software-engineer-frontend-developer-platform-payward--YXNoYnk6cGF5d2FyZDo0ZTUwZDBmMy1mNzEyLTQ2OWEtOGYyYy02ZmExZmVkZDBjY2I) | Payward | 2026-11-27 |
-| [[Job-32610] Senior Developer (Python/React/AI), Brazil](https://jobs.91-90-81-119.sslip.io/vaga/job-32610-senior-developer-python-react-ai-brazil-ciandt--bGV2ZXI6Y2lhbmR0OjRmYjc5ZGUyLTI2OGQtNDgwNy05ZDI1LTQyMzY5MmNhOTZiMA) | Ciandt | 2026-11-26 |
-| [Senior Laravel Developer + React - Latin America, Remote](https://jobs.91-90-81-119.sslip.io/vaga/senior-laravel-developer-react-latin-america-remote-bluelightconsultin--bGV2ZXI6Ymx1ZWxpZ2h0Y29uc3VsdGluZzo3OWE4ZmE5Mi02YTUwLTQwN2UtOWFlMy1lMWVmOTAzOWFmYTA) | Bluelightconsulting | 2026-11-19 |
-| [Senior Laravel Developer + React - Remote, Latin America](https://jobs.91-90-81-119.sslip.io/vaga/senior-laravel-developer-react-remote-latin-america-bluelightconsultin--bGV2ZXI6Ymx1ZWxpZ2h0Y29uc3VsdGluZzozZWE5ZjQyYy0wMzk1LTRmYzgtOWM3OS0wYmNhNGZhYzE5OWE) | Bluelightconsulting | 2026-11-19 |
 
 Mais: https://jobs.91-90-81-119.sslip.io/vagas/frontend
 
@@ -143,8 +135,8 @@ Mais: https://jobs.91-90-81-119.sslip.io/vagas/fullstack
 | [Senior Product Designer (Web + Mobile) \| GovTech SaaS](https://jobs.91-90-81-119.sslip.io/vaga/senior-product-designer-web-mobile-govtech-saas-jobgether--bGV2ZXI6am9iZ2V0aGVyOjIxYzNlODk3LThlYzgtNDE1MS1iNmZhLTM4ODliMTEyZTQyMQ) | Jobgether | 2026-12-10 |
 | [Senior Product Designer (Web + Mobile)](https://jobs.91-90-81-119.sslip.io/vaga/senior-product-designer-web-mobile-jobgether--bGV2ZXI6am9iZ2V0aGVyOjgyN2U4ZmMwLWM3MmMtNDUzMi05MWQ5LTkyODFlZmIzNmE5OQ) | Jobgether | 2026-12-10 |
 | [[Job - 32986] Senior Android Developer (AI Driven), Brazil](https://jobs.91-90-81-119.sslip.io/vaga/job-32986-senior-android-developer-ai-driven-brazil-ciandt--bGV2ZXI6Y2lhbmR0OjA0YjI5MWNjLTJlYWQtNDZhNy04ZjUzLTc0YWQ5NjE1YWZjYg) | Ciandt | 2026-12-09 |
-| [Senior Android Developer (100% Remote - 6 months fixed contract)](https://jobs.91-90-81-119.sslip.io/vaga/senior-android-developer-100-remote-6-months-fixed-contract-jobgether--bGV2ZXI6am9iZ2V0aGVyOjUyNDM4YTAwLWI0ODAtNDJkNi1iNGY1LWZlZDk2MTY5ZjQ5YQ) | Jobgether | 2026-12-08 |
 | [Engenheiro de Software Sr. (Android)](https://jobs.91-90-81-119.sslip.io/vaga/engenheiro-de-software-sr-android-pagbank--Z3VweToxMjg0NDU5Mw) | PagBank | 2026-12-03 |
+| [Senior Software Engineer - React Native - Consumer](https://jobs.91-90-81-119.sslip.io/vaga/senior-software-engineer-react-native-consumer-kraken-com--YXNoYnk6a3Jha2VuLmNvbTpmYjMxMzlmMi05YjEzLTQwMTUtODkxYy0zN2NhNzEzYzc1MGY) | Kraken Com | 2026-12-02 |
 
 Mais: https://jobs.91-90-81-119.sslip.io/vagas/mobile
 
